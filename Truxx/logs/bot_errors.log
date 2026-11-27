@@ -1,0 +1,34 @@
+2025-11-03 04:33:56,623 ERROR:Error in command mydog invoked by itsfizys (1124248109472550993): user is a required argument that is missing.
+NoneType: None
+2025-11-03 04:45:09,968 ERROR:Error in command search invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-03 04:49:39,743 ERROR:Error in command search invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-03 04:51:20,947 ERROR:Error in command search invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-03 04:52:23,579 ERROR:Error in command search invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-03 04:53:34,348 ERROR:Error in command search invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-03 04:54:04,077 ERROR:Error in command play invoked by itsfizys (1124248109472550993): query is a required argument that is missing.
+NoneType: None
+2025-11-05 05:35:17,267 ERROR:Error in command connectfour invoked by itsfizys (1124248109472550993): player is a required argument that is missing.
+NoneType: None
+2025-11-05 05:38:18,097 ERROR:Error in command slots invoked by itsfizys (1124248109472550993): You are on cooldown. Try again in 1.89s
+NoneType: None
+2025-11-05 05:38:19,548 ERROR:Error in command slots invoked by itsfizys (1124248109472550993): You are on cooldown. Try again in 0.49s
+NoneType: None
+2025-11-05 05:43:16,074 ERROR:Error in command slots invoked by itsfizys (1124248109472550993): You are on cooldown. Try again in 0.49s
+NoneType: None
+2025-11-05 05:53:08,221 ERROR:Error in command hack invoked by izhan7281 (1350529728951484536): member is a required argument that is missing.
+NoneType: None
+2025-11-05 05:53:37,555 ERROR:Error in command hack invoked by izhan7281 (1350529728951484536): Member "havk" not found.
+NoneType: None
+2025-11-05 05:53:53,179 ERROR:Error in command hack invoked by izhan7281 (1350529728951484536): Member "hack" not found.
+NoneType: None
+2025-11-05 05:57:44,180 ERROR:Error in command chess invoked by itsfizys (1124248109472550993): player is a required argument that is missing.
+NoneType: None
+2025-11-05 06:01:42,948 ERROR:Error in command help invoked by itsfizys (1124248109472550993): You are on cooldown. Try again in 4.01s
+NoneType: None
+2025-11-05 06:01:43,692 ERROR:Error in command help invoked by itsfizys (1124248109472550993): You are on cooldown. Try again in 2.78s
+NoneType: None
